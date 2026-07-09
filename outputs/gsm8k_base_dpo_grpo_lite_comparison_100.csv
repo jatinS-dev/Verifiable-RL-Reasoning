@@ -1,0 +1,4 @@
+model,method,accuracy_percent
+Qwen2.5-1.5B-Instruct,Base,38.0
+Qwen2.5-1.5B-Instruct,DPO,55.00000000000001
+Qwen2.5-1.5B-Instruct,GRPO-lite,56.99999999999999

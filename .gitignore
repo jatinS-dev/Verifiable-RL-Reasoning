@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Environments
+.venv/
+venv/
+.env
+
+# Cache
+cache/
+.cache/
+*.cache
+
+# Logs
+logs/
+*.out
+*.err
+
+# Large model checkpoints / adapters
+outputs/*_lora/
+outputs/checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# HuggingFace / datasets cache
+hf/
+datasets/
+
+# Slurm backup files
+*.slurm.save
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
